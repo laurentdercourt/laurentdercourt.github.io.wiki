@@ -14,3 +14,5 @@ conférences : I/O Google, Paris Web [(ici)](https://www.paris-web.fr/)
 -------------------
 Garder une trace : utilisation de l'appli pocket qui permet de partager toutes les sources et à n'importe quel moment.
 <a href="https://www.casimages.com/i/180514121106155238.jpg.html" target="_blank" title="pocket."><img src="https://nsa39.casimages.com/img/2018/05/14/180514121106155238.jpg" border="0" alt="pocket." /></a>
+En parallèle de POCKET, je tiens à jour un tableau qui se charge de répertorier les sujets abordés.
+ <a href="https://www.casimages.com/i/180514121311975196.jpg.html" target="_blank" title="tableau."><img src="https://nsa39.casimages.com/img/2018/05/14/180514121311975196.jpg" border="0" alt="tableau." /></a>
