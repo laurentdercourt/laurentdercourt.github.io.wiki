@@ -1,1 +1,3 @@
-Welcome to the laurentdercourt.github.io wiki!
+## Suivre les évolutions techniques,
+## et les bonnes pratiques,
+## toujours avoir ses outils.
