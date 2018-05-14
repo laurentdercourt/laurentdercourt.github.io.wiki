@@ -3,3 +3,9 @@ Près d'une centaine de comptes suivis, probablement beaucoup trop ! On peut les
 - veille techno au sens large : <a href="https://twitter.com/Numerama?lang=fr">@Numera</a>,<a href="https://twitter.com/pressecitron?lang=fr">@pressecitron</a>, <a href="https://twitter.com/flashtweet?lang=fr">@FlashTweet</a>
 - comptes spécifiques aux languages CSS, JAVASCRIPT,HTML... <a href="https://twitter.com/putaindecode?lang=fr">@putaindecode</a>, <a href="https://twitter.com/FrontEndTools">@FrontendTools</a>,
 - quelques événements : <a href="https://twitter.com/search?q=%40IoTWorldParis&src=typd&lang=fr">@IoTWorldParis</a>,<a href="https://twitter.com/SIdOevent">@SIdOevent</a>,<a href="https://twitter.com/search?q=%40web2day&src=typd">@Web2Day</a>
+##### Newsletter :
+- Frontend Focus, pour le web (cooperpress)
+- CSS-tricks
+- Javascript Weekly (cooperpress)
+##### Conférences/événements :
+conférences : I/O Google, Paris Web [ici](https://www.paris-web.fr/)
