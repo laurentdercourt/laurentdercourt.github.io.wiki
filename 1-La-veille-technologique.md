@@ -12,3 +12,5 @@ conférences : I/O Google, Paris Web [(ici)](https://www.paris-web.fr/)
 ##### Documentation :
 [DevDocs](http://devdocs.io/)
 -------------------
+Garder une trace : utilisation de l'appli pocket qui permet de partager toutes les sources et à n'importe quel moment.
+![pocket](<a href="https://www.casimages.com/i/180514121106155238.jpg.html" target="_blank" title="pocket."><img src="https://nsa39.casimages.com/img/2018/05/14/180514121106155238.jpg" border="0" alt="pocket." /></a>) 
