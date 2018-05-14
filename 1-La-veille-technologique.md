@@ -8,4 +8,4 @@ Près d'une centaine de comptes suivis, probablement beaucoup trop ! On peut les
 - CSS-tricks
 - Javascript Weekly (cooperpress)
 ##### Conférences/événements :
-conférences : I/O Google, Paris Web [ici](https://www.paris-web.fr/)
+conférences : I/O Google, Paris Web [(ici)](https://www.paris-web.fr/)
